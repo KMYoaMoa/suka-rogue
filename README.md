@@ -6,26 +6,22 @@
 
 ## Implementation Plan
 
-Scheduled Oct. 2026
+Backlog: Scheduled Nov. 2026
 
-- [ ] More Organized UI System
+- [ ] Save & Load
+- [ ] Music/Audio System
+
+Ice Box
+
 - [ ] Improve Appearance
   - [ ] Fonts for ASCII Mode
   - [ ] Improve UI Layout
   - [ ] Add Assets Mode
 - [ ] BFS Optimization
 
-Queued
-
-- [ ] Save & Load
-- [ ] Music/Audio System
-
-Experiments
+Spikes
 
 - [ ] Apply Cellular Automata After BSP
-
-Improvements
-
 
 Done
 
@@ -47,6 +43,7 @@ Done
 - [x] Basic Combat System
 - [x] Mob AI
 - [x] Clean-up-01
+- [x] More Organized UI System
 
 ## Player and Race
 
